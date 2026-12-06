@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-01T15:55:46.196190+00:00",
+ "generated": "2026-12-06T17:56:46.328850+00:00",
  "forward_start": "2026-10-10T00:00:00+00:00",
  "data_end": {
   "xauusd": "2026-09-25T20:44:00+00:00",
   "nas100": "2026-09-25T20:44:00+00:00",
-  "btcusdt": "2026-12-01T12:21:00+00:00"
+  "btcusdt": "2026-12-06T04:19:00+00:00"
  },
  "assets": {
   "xauusd": "Goud (XAUUSD)",
@@ -6275,6 +6275,44 @@
    "risk_pct": 0.5,
    "hot": true,
    "source": "papier"
+  },
+  {
+   "id": "btcusdt-15m-short-202612030832",
+   "asset": "btcusdt",
+   "tf": "15m",
+   "session": "london",
+   "direction": "short",
+   "entry_time": "2026-12-03T08:32:00+00:00",
+   "exit_time": "2026-12-03T14:14:00+00:00",
+   "entry": 55985.67,
+   "stop": 56356.74,
+   "exit": 53090.88,
+   "r": 4.7686,
+   "r_gross": 4.9006,
+   "exit_reason": "ema",
+   "status": "closed",
+   "risk_pct": 0.5,
+   "hot": true,
+   "source": "papier"
+  },
+  {
+   "id": "btcusdt-15m-short-202612040915",
+   "asset": "btcusdt",
+   "tf": "15m",
+   "session": "london",
+   "direction": "short",
+   "entry_time": "2026-12-04T09:15:00+00:00",
+   "exit_time": "2026-12-04T10:26:00+00:00",
+   "entry": 50767.2,
+   "stop": 51552.1,
+   "exit": 51552.1,
+   "r": -1.0526,
+   "r_gross": -1.0,
+   "exit_reason": "stop",
+   "status": "closed",
+   "risk_pct": 0.5,
+   "hot": true,
+   "source": "papier"
   }
  ],
  "summary": {
@@ -6290,14 +6328,14 @@
    "max_dd_pct": 10.84
   },
   "papier": {
-   "trades": 53,
+   "trades": 55,
    "open": 0,
-   "win_rate": 0.415,
-   "total_r": -1.66,
-   "avg_r": -0.031,
-   "avg_win_r": 1.92,
-   "avg_loss_r": -1.42,
-   "return_pct": 4.6,
+   "win_rate": 0.418,
+   "total_r": 2.05,
+   "avg_r": 0.037,
+   "avg_win_r": 2.04,
+   "avg_loss_r": -1.4,
+   "return_pct": 6.53,
    "max_dd_pct": 8.51
   }
  }
