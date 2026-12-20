@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-14T01:00:41.845980+00:00",
+ "generated": "2026-12-20T15:17:34.271506+00:00",
  "forward_start": "2026-10-10T00:00:00+00:00",
  "data_end": {
   "xauusd": "2026-09-25T20:44:00+00:00",
   "nas100": "2026-09-25T20:44:00+00:00",
-  "btcusdt": "2026-12-13T10:18:00+00:00"
+  "btcusdt": "2026-12-20T02:25:00+00:00"
  },
  "assets": {
   "xauusd": "Goud (XAUUSD)",
@@ -6465,6 +6465,63 @@
    "risk_pct": 0.5,
    "hot": true,
    "source": "papier"
+  },
+  {
+   "id": "btcusdt-15m-short-202612141100",
+   "asset": "btcusdt",
+   "tf": "15m",
+   "session": "london",
+   "direction": "short",
+   "entry_time": "2026-12-14T11:00:00+00:00",
+   "exit_time": "2026-12-14T11:06:00+00:00",
+   "entry": 46811.26,
+   "stop": 46941.75,
+   "exit": 46941.75,
+   "r": -1.287,
+   "r_gross": -1.0,
+   "exit_reason": "stop",
+   "status": "closed",
+   "risk_pct": 0.5,
+   "hot": true,
+   "source": "papier"
+  },
+  {
+   "id": "btcusdt-15m-long-202612170815",
+   "asset": "btcusdt",
+   "tf": "15m",
+   "session": "london",
+   "direction": "long",
+   "entry_time": "2026-12-17T08:15:00+00:00",
+   "exit_time": "2026-12-17T08:58:00+00:00",
+   "entry": 45172.0,
+   "stop": 44931.09,
+   "exit": 44931.09,
+   "r": -1.15,
+   "r_gross": -1.0,
+   "exit_reason": "stop",
+   "status": "closed",
+   "risk_pct": 0.5,
+   "hot": true,
+   "source": "papier"
+  },
+  {
+   "id": "btcusdt-15m-short-202612190945",
+   "asset": "btcusdt",
+   "tf": "15m",
+   "session": "london",
+   "direction": "short",
+   "entry_time": "2026-12-19T09:45:00+00:00",
+   "exit_time": "2026-12-19T10:56:00+00:00",
+   "entry": 46938.28,
+   "stop": 47058.65,
+   "exit": 47058.65,
+   "r": -1.3168,
+   "r_gross": -1.0,
+   "exit_reason": "stop",
+   "status": "closed",
+   "risk_pct": 0.5,
+   "hot": true,
+   "source": "papier"
   }
  ],
  "summary": {
@@ -6480,14 +6537,14 @@
    "max_dd_pct": 10.84
   },
   "papier": {
-   "trades": 63,
+   "trades": 66,
    "open": 0,
-   "win_rate": 0.46,
-   "total_r": 10.67,
-   "avg_r": 0.169,
+   "win_rate": 0.439,
+   "total_r": 6.92,
+   "avg_r": 0.105,
    "avg_win_r": 2.01,
-   "avg_loss_r": -1.4,
-   "return_pct": 11.18,
+   "avg_loss_r": -1.39,
+   "return_pct": 9.1,
    "max_dd_pct": 8.51
   }
  }
