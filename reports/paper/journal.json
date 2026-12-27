@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-20T15:17:34.271506+00:00",
+ "generated": "2026-12-27T16:16:32.168940+00:00",
  "forward_start": "2026-10-10T00:00:00+00:00",
  "data_end": {
   "xauusd": "2026-09-25T20:44:00+00:00",
   "nas100": "2026-09-25T20:44:00+00:00",
-  "btcusdt": "2026-12-20T02:25:00+00:00"
+  "btcusdt": "2026-12-27T02:54:00+00:00"
  },
  "assets": {
   "xauusd": "Goud (XAUUSD)",
@@ -6522,6 +6522,82 @@
    "risk_pct": 0.5,
    "hot": true,
    "source": "papier"
+  },
+  {
+   "id": "btcusdt-15m-long-202612200833",
+   "asset": "btcusdt",
+   "tf": "15m",
+   "session": "london",
+   "direction": "long",
+   "entry_time": "2026-12-20T08:33:00+00:00",
+   "exit_time": "2026-12-20T09:06:00+00:00",
+   "entry": 46622.65,
+   "stop": 46465.66,
+   "exit": 46465.66,
+   "r": -1.2413,
+   "r_gross": -1.0,
+   "exit_reason": "stop",
+   "status": "closed",
+   "risk_pct": 0.25,
+   "hot": false,
+   "source": "papier"
+  },
+  {
+   "id": "btcusdt-15m-short-202612211100",
+   "asset": "btcusdt",
+   "tf": "15m",
+   "session": "london",
+   "direction": "short",
+   "entry_time": "2026-12-21T11:00:00+00:00",
+   "exit_time": "2026-12-21T11:21:00+00:00",
+   "entry": 45081.75,
+   "stop": 45196.89,
+   "exit": 45196.89,
+   "r": -1.3132,
+   "r_gross": -1.0,
+   "exit_reason": "stop",
+   "status": "closed",
+   "risk_pct": 0.25,
+   "hot": false,
+   "source": "papier"
+  },
+  {
+   "id": "btcusdt-15m-long-202612230835",
+   "asset": "btcusdt",
+   "tf": "15m",
+   "session": "london",
+   "direction": "long",
+   "entry_time": "2026-12-23T08:35:00+00:00",
+   "exit_time": "2026-12-23T08:38:00+00:00",
+   "entry": 47301.95,
+   "stop": 47173.07,
+   "exit": 47173.07,
+   "r": -1.2936,
+   "r_gross": -1.0,
+   "exit_reason": "stop",
+   "status": "closed",
+   "risk_pct": 0.25,
+   "hot": false,
+   "source": "papier"
+  },
+  {
+   "id": "btcusdt-15m-short-202612231115",
+   "asset": "btcusdt",
+   "tf": "15m",
+   "session": "london",
+   "direction": "short",
+   "entry_time": "2026-12-23T11:15:00+00:00",
+   "exit_time": "2026-12-23T11:17:00+00:00",
+   "entry": 47157.65,
+   "stop": 47239.89,
+   "exit": 47239.89,
+   "r": -1.4587,
+   "r_gross": -1.0,
+   "exit_reason": "stop",
+   "status": "closed",
+   "risk_pct": 0.25,
+   "hot": false,
+   "source": "papier"
   }
  ],
  "summary": {
@@ -6537,14 +6613,14 @@
    "max_dd_pct": 10.84
   },
   "papier": {
-   "trades": 66,
+   "trades": 70,
    "open": 0,
-   "win_rate": 0.439,
-   "total_r": 6.92,
-   "avg_r": 0.105,
+   "win_rate": 0.414,
+   "total_r": 1.61,
+   "avg_r": 0.023,
    "avg_win_r": 2.01,
-   "avg_loss_r": -1.39,
-   "return_pct": 9.1,
+   "avg_loss_r": -1.38,
+   "return_pct": 7.66,
    "max_dd_pct": 8.51
   }
  }
